@@ -249,7 +249,7 @@ Every planted bug was caught. With default rates, banker's rounding would **not*
 
 **What I did:**
 
-I installed Python. Later I did the banker's-rounding check myself in `billing/money.py`. My first edit lost its indentation and Python stopped with a `SyntaxError`. The AI fixed the indentation and ran the check: 4 tests failed with the bug, and all 109 passed after it was undone.
+I installed Python. Later I did the banker's-rounding check myself in `billing/money.py`. My first edit lost its indentation and Python stopped with a `SyntaxError`. The AI fixed the indentation and ran the check: 4 tests failed with the bug, and all 109 passed after it was undone. Later I ran the full suite myself (`py -m pytest -v`): **109 passed** on my machine.
 
 **Better prompt, in hindsight:**
 
